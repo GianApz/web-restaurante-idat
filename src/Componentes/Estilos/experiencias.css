@@ -1,0 +1,157 @@
+.experiencias-section {
+  min-height: 100vh;
+  background-image: url('/public/img/experienciasfondo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.experiencias-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(0, 0, 0, 0.1), rgba(10, 10, 10, 0.3));
+  z-index: 0;
+}
+
+.experiencias-content {
+  max-width: 800px;
+  position: relative;
+  z-index: 1;
+}
+
+.btn-volverex {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #aaa;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-volverex:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.reservaciones p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.contenedor {
+  padding: 20px 25px;
+  background: rgba(0, 0, 0, 0.5);
+  border: 1px solid white;
+  border-radius: 30px;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+}
+
+.contenedor:hover {
+  background: rgba(0, 0, 0, 1);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.15);
+}
+
+.contenedor h5 {
+  margin-bottom: 10px;
+  color: white;
+}
+
+.contenedor p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.btn-reservar {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #aaa;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-reservar:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Tablets grandes y laptops pequeñas */
+@media (max-width: 992px) {
+  .experiencias-section {
+    padding: 50px 15px;
+  }
+
+  .experiencias-content {
+    max-width: 700px;
+  }
+
+  .contenedor {
+    padding: 18px 20px;
+  }
+
+  .contenedor p {
+    font-size: 14px;
+  }
+}
+
+/* Tablets y móviles grandes */
+@media (max-width: 768px) {
+  .experiencias-section {
+    text-align: left;
+    padding: 40px 15px;
+  }
+
+  .experiencias-content {
+    max-width: 90%;
+  }
+
+  .contenedor {
+    border-radius: 20px;
+    padding: 16px;
+  }
+
+  .contenedor h5 {
+    font-size: 16px;
+  }
+
+  .btn-volverex,
+  .btn-reservar {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+}
+
+/* Móviles pequeños */
+@media (max-width: 576px) {
+  .experiencias-section {
+    padding: 30px 10px;
+  }
+
+  .contenedor {
+    padding: 14px;
+    border-radius: 15px;
+  }
+
+  .contenedor p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .btn-volverex,
+  .btn-reservar {
+    width: 100%;
+    padding: 10px;
+    font-size: 13px;
+  }
+}

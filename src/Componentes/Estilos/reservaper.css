@@ -1,0 +1,192 @@
+.reserva-section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px 40px;
+  background-image: url('/public/img/reservafondo.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.titulo {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.reserva-container {
+  width: 80%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid white;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.reserva-header {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  opacity: 0.9;
+}
+
+.reserva-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 10px;
+}
+
+.reserva-step.active {
+  color: white;
+}
+
+.reserva-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.reserva-content h2 {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.reserva-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.reserva-num {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.reserva-num:hover,
+.reserva-num.selected {
+  background: white;
+  color: #333;
+}
+
+.botones-navegacion {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-volver,
+.btn-continuar {
+  flex: 1;
+  min-width: 120px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.btn-volver {
+  background: white;
+  color: #333;
+}
+
+.btn-volver:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+.btn-continuar {
+  background: white;
+  color: #333;
+}
+
+.btn-continuar:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Pantallas pequeñas (<576px) */
+@media (max-width: 575.98px) {
+  .reserva-container {
+    width: 95%;
+    padding: 30px 15px;
+  }
+
+  .reserva-header {
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+  }
+
+  .reserva-buttons {
+    gap: 10px;
+  }
+
+  .reserva-num {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  .botones-navegacion {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/* Pantallas medianas (576px - 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .reserva-container {
+    width: 90%;
+    padding: 35px 20px;
+  }
+
+  .reserva-num {
+    width: 45px;
+    height: 45px;
+    font-size: 17px;
+  }
+
+  .botones-navegacion {
+    flex-direction: row;
+    gap: 10px;
+  }
+}
+
+/* Pantallas grandes (>768px) */
+@media (min-width: 768px) {
+  .reserva-container {
+    width: 80%;
+    padding: 40px 20px;
+  }
+
+  .reserva-num {
+    width: 50px;
+    height: 50px;
+    font-size: 18px;
+  }
+
+  .botones-navegacion {
+    flex-direction: row;
+  }
+}

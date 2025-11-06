@@ -1,0 +1,114 @@
+.section-image {
+  height: 100vh;
+  background-image: url("/public/img/valores.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.section-image::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.cards-container {
+  position: relative;
+  z-index: 1;
+  padding-top: 2rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.card-overlay-nav {
+  background-color: rgba(0, 0, 0, 0.3);
+  border: 1px solid white;
+  border-radius: 1rem;
+  transition: background-color 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;            
+  padding: 1.5rem; 
+}
+
+.card-overlay-nav:hover {
+  background-color: rgba(0,0,0,0.6);
+}
+
+.card-overlay-nav h5 {
+  margin-bottom: 0.5rem;
+  color:white;
+  font-size: 1rem;
+}
+
+.card-overlay-nav p {
+  margin: 0;
+  font-size: 0.9rem;
+  color:white;
+}
+
+.card-icon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 0.5rem;
+}
+
+/* Pantallas pequeñas (<576px) */
+@media (max-width: 575.98px) {
+  .card-overlay-nav {
+    padding: 1rem;
+  }
+
+  .card-overlay-nav h5 {
+    font-size: 0.95rem;
+  }
+
+  .card-overlay-nav p {
+    font-size: 0.8rem;
+  }
+
+  .card-icon {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+/* Pantallas medianas (576px - 768px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .card-overlay-nav h5 {
+    font-size: 0.85rem;
+  }
+
+  .card-overlay-nav p {
+    font-size: 0.75rem;
+  }
+
+  .card-icon {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+/* Pantallas grandes (>768px) */
+@media (min-width: 768px) {
+  .card-overlay-nav h5 {
+    font-size: 1.1rem;
+  }
+
+  .card-overlay-nav p {
+    font-size: 0.9rem;
+  }
+
+  .card-icon {
+    width: 50px;
+    height: 50px;
+  }
+}

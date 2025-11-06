@@ -1,0 +1,177 @@
+.reservadatos-section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 40px;
+  background-image: url('/public/img/reservafondo.jpg');
+  background-size: cover;
+  background-position: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.reservadatos-wrapper {
+  position: relative;
+  width: 80%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.reservadatos-titulo {
+  position: relative;
+  color: white;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.reservadatos-container {
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid white;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.reservadatos-header {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.reservadatos-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.reservadatos-step.active {
+  color: white;
+}
+
+.reservadatos-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.reservadatos-subtitulo {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.reservadatos-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.reservadatos-form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.reservadatos-form-group input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.15);
+  color: black;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.reservadatos-form-group input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.reservadatos-form-group input:focus {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: white;
+}
+
+.reservadatos-botones-navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.reservadatos-btn-volver,
+.reservadatos-btn-continuar {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background: white;
+  color: #333;
+}
+
+.reservadatos-btn-volver:hover,
+.reservadatos-btn-continuar:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Pantallas medianas (576px - 767px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .reservadatos-wrapper {
+    width: 100%;
+  }
+
+  .reservadatos-titulo {
+    font-size: 1.6rem;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .reservadatos-container {
+    padding: 30px 20px;
+  }
+
+  .reservadatos-subtitulo {
+    font-size: 1.1rem;
+  }
+
+  .reservadatos-form-group input {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .reservadatos-botones-navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+  }
+
+  .reservadatos-btn-volver,
+  .reservadatos-btn-continuar {
+    width: 100%;
+  }
+
+  .reservadatos-header {
+    gap: 10px;
+  }
+
+  .reservadatos-step span {
+    font-size: 12px;
+  }
+
+  .reservadatos-icon {
+    width: 25px;
+    height: 25px;
+  }
+}

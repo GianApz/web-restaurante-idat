@@ -1,0 +1,139 @@
+.login-section {
+  height: 100vh;
+  background-image: url('/public/img/loginfondo.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+
+.login-box {
+  position: relative;
+  background-color: rgba(0, 0, 0, 0.4);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid white;
+  z-index: 1;
+  width: 500px;
+  max-width: 90%;
+  height: auto;
+  padding: 40px 20px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.login-box h2 {
+  font-size: 1.8rem;
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.datos p {
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.datos input {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid white;
+  border-radius: 30px;
+  padding: 10px 15px;
+  color: #fff;
+  margin-bottom: 15px;
+  outline: none;
+}
+
+.input-login::placeholder {
+  color: #ccc;
+}
+
+.btn-login {
+  height: 40px;
+  width: 200px;
+  background-color: #ffffff;
+  color: #000;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background-color: #d9d9d9;
+  color: black;
+  transform: scale(1.05);
+}
+
+/* Pantallas pequeñas (<576px) */
+@media (max-width: 575.98px) {
+  .login-box {
+    width: 80%;
+    padding: 30px 15px;
+  }
+
+  .login-box h2 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .datos input {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+
+  .btn-login {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+/* Pantallas medianas (576px - 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .login-box {
+    width: 400px;
+    padding: 35px 20px;
+  }
+
+  .login-box h2 {
+    font-size: 1.6rem;
+  }
+
+  .btn-login {
+    width: 80%;
+  }
+}
+
+/* Pantallas grandes (>768px) */
+@media (min-width: 768px) {
+  .login-box {
+    width: 500px;
+    padding: 40px 20px;
+  }
+
+  .login-box h2 {
+    font-size: 1.8rem;
+  }
+
+  .btn-login {
+    width: 200px;
+  }
+}

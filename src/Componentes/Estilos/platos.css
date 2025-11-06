@@ -1,0 +1,110 @@
+.section-three-cards {
+    min-height: 100vh;
+    background-color: #1A1A1A;
+    color: white;
+    padding: 80px 20px;
+}
+
+.section-three-cards h2 {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.three-img {
+    width: 100%;          
+    max-width: 370px;     
+    height: 280px;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.carousel-control-prev {
+    left: -50px;                 
+}
+
+.carousel-control-next {
+    right: -50px;                 
+}
+
+/* Pantallas pequeñas (<576px) */
+@media (max-width: 575.98px) {
+    .section-three-cards {
+        padding: 60px 10px;
+    }
+
+    .section-three-cards h2 {
+        font-size: 1.5rem;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .three-img {
+        height: 180px;
+        max-width: 85%;
+    }
+
+    .carousel-control-prev {
+        left: -30px;
+    }
+
+    .carousel-control-next {
+        right: -30px;
+    }
+
+    .section-three-cards p,
+    .section-three-cards h5 {
+        font-size: 0.85rem;
+    }
+}
+
+/* Pantallas medianas (576px - 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .three-img {
+        height: 220px;
+        max-width: 85%;
+    }
+
+    .section-three-cards h2 {
+        font-size: 1.75rem;
+    }
+
+    .section-three-cards p,
+    .section-three-cards h5 {
+        font-size: 0.9rem;
+    }
+
+    .carousel-control-prev {
+        left: -30px;
+    }
+
+    .carousel-control-next {
+        right: -30px;
+    }
+}
+
+/* Pantallas grandes (>768px) */
+@media (min-width: 768px) {
+    .three-img {
+        height: 280px;
+        max-width: 370px;
+    }
+
+    .section-three-cards h2 {
+        font-size: 2rem;
+    }
+
+    .section-three-cards p,
+    .section-three-cards h5 {
+        font-size: 1rem;
+    }
+
+    .carousel-control-prev {
+        left: -150px;
+    }
+
+    .carousel-control-next {
+        right: -150px;
+    }
+}

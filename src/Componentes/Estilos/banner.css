@@ -1,0 +1,158 @@
+.banner {
+  height: 100vh;
+  background-image: url("/public/img/portada.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.banner::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.banner-content {
+  position: relative;
+  z-index: 1;
+  padding-left: 200px;
+  max-width: 750px;
+}
+
+.navbar {
+  z-index: 10;
+  backdrop-filter: blur(6px);
+  background-color: rgba(0, 0, 0, 0.3) !important;
+  transition: background-color 0.3s ease;
+}
+
+.navbar:hover {
+  background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+h1{
+  font-size: 4rem;
+}
+
+.banner-content .btn-custom {
+  color: white;
+  background-color: rgba(0,0,0,0.3);
+  border: 1px solid white;
+  padding: 0.75rem 4.5rem;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.banner-content .btn-custom:hover {
+  background-color: rgba(0,0,0,0.6);
+}
+
+.login-icon img {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  filter: brightness(0) invert(1);
+}
+
+.login-icon img:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+.login-iconadmin img {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  filter: brightness(0) invert(1);
+}
+
+.login-iconadmin img:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+/* 1. TABLETS - (pantallas medianas) */
+
+@media (max-width: 992px) {
+  .banner-content {
+    padding-left: 100px;
+    max-width: 600px;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+
+  .banner-content .btn-custom {
+    padding: 0.6rem 3rem;
+    font-size: 1rem;
+  }
+
+  .login-icon img {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* 2. MÓVILES GRANDES - (pantallas <768px) */
+
+@media (max-width: 768px) {
+  .banner-content {
+    padding-left: 50px;
+    max-width: 90%;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .banner-content .btn-custom {
+    padding: 0.5rem 2.5rem;
+    font-size: 0.95rem;
+  }
+
+  .login-icon img {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+/* 3. MÓVILES PEQUEÑOS - (pantallas <576px) */
+
+@media (max-width: 576px) {
+  .banner {
+    height: 90vh;
+  }
+
+  .banner-content {
+    padding-left: 20px;
+    text-align: left;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .banner-content p {
+    font-size: 0.9rem;
+  }
+
+  .banner-content .btn-custom {
+    padding: 0.4rem 2rem;
+    font-size: 0.9rem;
+  }
+
+  .login-icon img {
+    width: 22px;
+    height: 22px;
+  }
+}

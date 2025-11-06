@@ -1,0 +1,176 @@
+.reservahora-section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 40px;
+  background-image: url('/public/img/reservafondo.jpg');
+  background-size: cover;
+  background-position: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.reservahora-wrapper {
+  position: relative;
+  width: 80%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.titulohora {
+  position: relative;
+  color: white;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.reservahora-container {
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid white;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+.reservahora-header {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 40px;
+  opacity: 0.9;
+}
+
+.reservahora-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.reservahora-step.active {
+  color: white;
+}
+
+.reserva-icon {
+  width: 30px;
+  height: 30px;
+}
+
+.titulohoravisita {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.reservahora-buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+
+.reservahora-num {
+  width: 180px;
+  height: 40px;
+  border-radius: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.reservahora-num:hover,
+.reservahora-num.selected {
+  background: white;
+  color: #333;
+}
+
+.botones-navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.btn-volver,
+.btn-continuar {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background: white;
+  color: #333;
+}
+
+.btn-volver:hover,
+.btn-continuar:hover {
+  background: rgba(255, 255, 255, 0.8);
+}
+
+/* Pequeñas (móviles: <576px) */
+@media (max-width: 575.98px) {
+  .reservahora-buttons {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .reservahora-num {
+    width: 100%;
+    max-width: 200px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .botones-navegacion {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn-volver,
+  .btn-continuar {
+    width: 100%;
+  }
+
+  .titulohoravisita {
+    font-size: 1.4rem;
+  }
+
+  .reservahora-container {
+    padding: 30px 20px;
+  }
+}
+
+/* Medianas (tablets: 576px - 767px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .reservahora-buttons {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  .reservahora-num {
+    width: 140px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .botones-navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+  }
+
+  .btn-volver,
+  .btn-continuar {
+    width: 90%;
+  }
+}
